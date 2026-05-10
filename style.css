@@ -1,0 +1,57 @@
+/* TASK 1 */
+.transition-button {
+    padding: 10px 20px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease;
+}
+
+.transition-button:hover {
+    background-color: #1d6fa5;
+}
+
+/* TASK 2 */
+.animation-box {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation: moveBox 3s infinite alternate;
+}
+
+@keyframes moveBox {
+    from { transform: translateX(0); }
+    to { transform: translateX(200px); }
+}
+
+/* TASK 3 */
+.pseudo-list li:hover {
+    color: red;
+}
+
+/* TASK 4 */
+.filtered-image {
+    width: 300px;
+    filter: grayscale(100%);
+    transition: filter 0.3s ease;
+}
+
+.filtered-image:hover {
+    filter: grayscale(0%);
+}
+
+/* TASK 5 */
+.quote {
+    font-style: italic;
+    position: relative;
+    padding-left: 40px;
+}
+
+.quote::before {
+    content: "“";
+    font-size: 60px;
+    color: #ccc;
+    position: absolute;
+    left: 0;
+    top: -20px;
+}
